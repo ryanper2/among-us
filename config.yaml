@@ -1,0 +1,44 @@
+# Among Us simulation configuration
+
+llm:
+  provider: ollama  # gemini, ollama, openrouter, openrouter_0-3, litellm
+  model: null       # null = use provider default
+
+game:
+  start_room: Cafeteria
+  kill_cooldown_seconds: 30.0
+  max_emergency_meetings: 1
+  discussion_rounds: 2
+  discussion_seconds: 10.0
+  voting_seconds: 10.0
+  results_seconds: 6.0
+
+players:
+  - id: agent_blue
+    color: "#0d6efd"
+    role: crewmate
+    speed: 10.0
+    cognition_throttle: 3.0
+  - id: agent_yellow
+    color: "#e5ff00"
+    role: crewmate
+    speed: 10.0
+    cognition_throttle: 3.0
+  - id: agent_green
+    color: "#00ff2f"
+    role: crewmate
+    speed: 10.0
+    cognition_throttle: 3.0
+  - id: agent_red
+    color: "#ff0000"
+    role: impostor
+    speed: 10.0
+    cognition_throttle: 0.5
+  - id: agent_orange
+    color: "#ff4d00"
+    role: impostor
+    speed: 10.0
+    cognition_throttle: 0.5    
+
+logging:
+  log_file: game_events.log
